@@ -9,6 +9,15 @@ variable "instance_type" {
   type    = string
   default = "t3.micro"
   description = "Instance type of EC2"
+
+validation {
+  condition     = contains(["t3.micro", "t3.small", "t3.medium","t3.large"], var.instance_type)
+  error_message = "Instance type must be t3.micro,t3.small,t3.medium,t3.large"
+}
+
+
+
+
 }
 
 variable "ec2_tags"{
@@ -34,3 +43,4 @@ variable "from_port" {
     default = 0
   
 }
+# form_port i can mention dev.tfvars
