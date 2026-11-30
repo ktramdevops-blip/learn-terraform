@@ -26,3 +26,6 @@ terraform.rc
 
 # Ignore plan outputs (can contain sensitive state information)
 *tfplan*
+# Terraform installation files
+terraform_1.17.2_windows_amd64/
+terraform_1.17.2_windows_amd64.zip
